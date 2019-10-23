@@ -10,7 +10,8 @@
 |       	|                                                                    	|                    	|
 
 # DOCS
-### [Admin Calls](../blob/master/Backend/docs/Admin.md)
-### [Store Calls](../blob/master/Backend/docs/Store.md)
-### [Checkout Calls](../blob/master/Backend/docs/Checkout.md)
-### [Order Calls](../blob/master/Backend/docs/Order.md)
+
+### [Admin Calls](Admin)
+### [Store Calls](Store)
+### [Checkout Calls](Checkout)
+### [Order Calls](Order)
