@@ -34,6 +34,14 @@
 |             	| amount                  	| The amount of products available	|
 |             	| available               	| Boolean whether the product is available |
 
+## Get a product's image
+| Endpoint    	| /product/image/:id			|
+|-------------	|------------------------	|
+| Method      	| GET                   	|
+| Description 	| Get a product's image, replace ':id' with the product's id.		|
+
+
+# Cart
 ## Get a cart
 | Endpoint    	| /cart						 	|                                  	|
 |-------------	|------------------------	|----------------------------------	|
@@ -42,9 +50,3 @@
 | Body        	|                        	|                                  	|
 |             	| items            	      | An array of objects with schema { id, amount } per each item.				|
 | Returns     	| Array of products from the user's cart. |                                  	|
-
-## Get a product's image
-| Endpoint    	| /product/image/:id			|
-|-------------	|------------------------	|
-| Method      	| GET                   	|
-| Description 	| Get a product's image, replace ':id' with the product's id.		|
