@@ -11,4 +11,4 @@
 
 # DOCS
 
-[Admin Calls](../docs/Admin.md)
+[Admin Calls](../blob/master/Backend/docs/Admin.md)
