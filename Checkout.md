@@ -2,7 +2,7 @@
 | Endpoint    	| /checkout					 	|                                  	|
 |-------------	|------------------------	|----------------------------------	|
 | Method      	| POST                   	|                                  	|
-| Description 	| Get the info for the user's cart.	|                        	|
+| Description 	| Initialize an order from a given cart.	|                        	|
 | Body        	|                        	|                                  	|
 |             	| items            	      | An array of objects with schema { id, amount } per each item.				|
 | Returns     	| 									|                                  	|
@@ -15,7 +15,7 @@
 | Endpoint    	| /checkout/get			 	|                                  	|
 |-------------	|------------------------	|----------------------------------	|
 | Method      	| POST                   	|                                  	|
-| Description 	| Get the info for the user's cart.	|                        	|
+| Description 	| Get the info from an order with the given token.	|                        	|
 | Body        	|                        	|                                  	|
 |             	| order_token             	| The new order's token, saved from /checkout call. |
 | Returns     	| 									|                                  	|
